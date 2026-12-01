@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="mesControles.js"></script>
+  </head>
+  <body>
+    <h1>filtrer les signalment par region et periode</h1>
+    <form action="afficher.php" method="post" onsubmit="return affiche()">
+      <fieldset>
+        <table>
+          <tr>
+            <td><label for="reg">region</label></td>
+            <td>
+              <select name="reg" id="reg">
+                <option value="">selectionner une region</option>
+                <option value="sidi bouzid">sidi bouzid</option>
+                <option value="kasserine">kasserine</option>
+                <option value="bizerte">bizerte</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="datdeb">date de debut</label></td>
+            <td><input type="date" name="datdeb" id="datdeb"></td>
+            <td><label for="datfin">date de fin</label></td>
+            <td><input type="date" name="datfin" id="datfin"></td>
+          </tr>
+        </table>
+      </fieldset>
+      <tr>
+          <td><input type="reset" name="" id="" value="reset"><input type="submit" name="" id="" value="afficher"></td>
+      </tr>
+    </form>
+  </body>
+</html>
