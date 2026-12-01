@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="mesStyles.css">
+    <script src="mesControles.js"></script>
+</head>
+<body onload="charger()">
+    <form action="signaler.php" method="post" onsubmit="return signaler()">
+        <h1>signaler un probleme s'eau</h1>
+        <fieldset>
+            <legend>informations de l'utilisateur</legend>
+            <table>
+                <tr>
+                    <td><label for="noc">nom complet</label></td>
+                    <td><input type="text" name="noc" id="noc"></td>
+                </tr>
+                <tr>
+                    <td><label for="adr">adresse mail</label></td>
+                    <td><input type="email" name="adr" id="adr"></td>
+                </tr>
+                <tr>
+                    <td><label for="tele">telephone</label></td>
+                    <td><input type="text" name="tele" id="tele"></td>
+                </tr>
+                <tr>
+                    <td><label for="pin">code pin (4 chiffres)</label></td>
+                    <td><input type="text" name="pin" id="pin"></td>
+                </tr>
+            </table>
+        </fieldset>
+        <fieldset>
+            <legend>informations de signalment</legend>
+            <table>
+                <tr>
+                    <td><label for="desc">description du probleme</label></td>
+                    <td><textarea name="desc" id="desc" cols="50" rows="5"></textarea></td>
+                </tr>
+                <tr>
+                    <td><label for="">type d'incident</label></td>
+                    <td><input type="radio" name="rd" id="rd1" checked value="f">fuite<input type="radio" name="rd" id="rd2" value="c">coupure<input type="radio" name="rd" id="rd3" value="p">pollution</td>
+                </tr>
+                <tr>
+                    <td><label for="reg">region</label></td>
+                    <td>
+                        <select name="reg" id="reg">
+                            <option value="">selectionner une region</option>
+                            <option value="sidi bouzid">sidi bouzid</option>
+                            <option value="kasserine">kasserine</option>
+                            <option value="bizerte">bizerte</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="dat">date de signalment</label></td>
+                    <td><input type="date" name="dat" id="dat"></td>
+                </tr>
+            </table>
+        </fieldset>
+        <tr>
+            <td><input type="reset" name="" id="" value="annuler"><input type="submit" name="" id="" value="envoyer"></td>
+        </tr>
+    </form>
+</body>
+</html>
